@@ -19,8 +19,8 @@ body {
 }
 
 ::selection {
-  background: #f59e0b;
-  color: #0a0a0a;
+  background: #ef2424;
+  color: #ffffff;
 }
 
 .text-display {
@@ -34,7 +34,7 @@ body {
 }
 
 .btn-primary {
-  @apply btn bg-ember-500 text-ink-950 hover:bg-ember-400 hover:shadow-[0_0_28px_-6px_rgba(245,158,11,0.7)];
+  @apply btn bg-ember-500 text-white hover:bg-ember-400 hover:shadow-[0_0_28px_-6px_rgba(239,36,36,0.7)];
 }
 
 .btn-ghost {
@@ -63,7 +63,7 @@ body {
 }
 
 .card:hover {
-  @apply border-ember-500/40 shadow-[0_10px_40px_-12px_rgba(245,158,11,0.35)];
+  @apply border-ember-500/40 shadow-[0_10px_40px_-12px_rgba(239,36,36,0.4)];
 }
 
 .hairline {

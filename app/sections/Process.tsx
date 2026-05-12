@@ -21,7 +21,7 @@ export function Process() {
           {process.map((p, i) => (
             <Reveal key={p.step} delay={i * 0.07}>
               <div className="relative">
-                <div className="relative z-10 grid h-14 w-14 place-items-center rounded-full border border-ember-500/40 bg-ink-950 text-ember-500 shadow-[0_0_24px_-6px_rgba(245,158,11,0.5)]">
+                <div className="relative z-10 grid h-14 w-14 place-items-center rounded-full border border-ember-500/40 bg-ink-950 text-ember-500 shadow-[0_0_24px_-6px_rgba(239,36,36,0.55)]">
                   <span className="text-display text-lg">{p.step}</span>
                 </div>
                 <h3 className="mt-6 text-xl font-semibold tracking-tight">

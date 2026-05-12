@@ -23,17 +23,17 @@ const config: Config = {
           600: "#2a2c31",
         },
         ember: {
-          400: "#fbbf24",
-          500: "#f59e0b",
-          600: "#ea580c",
-          700: "#c2410c",
+          400: "#ff5252",
+          500: "#ef2424",
+          600: "#dc1414",
+          700: "#a40d0d",
         },
       },
       backgroundImage: {
         "grid-faint":
           "linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)",
         "topo":
-          "radial-gradient(circle at 20% 30%, rgba(245,158,11,0.08), transparent 40%), radial-gradient(circle at 80% 70%, rgba(234,88,12,0.06), transparent 45%)",
+          "radial-gradient(circle at 20% 30%, rgba(239,36,36,0.10), transparent 40%), radial-gradient(circle at 80% 70%, rgba(220,20,20,0.07), transparent 45%)",
         "hero-fade":
           "linear-gradient(180deg, rgba(7,7,7,0.0) 0%, rgba(7,7,7,0.6) 60%, rgba(7,7,7,1) 100%)",
       },
