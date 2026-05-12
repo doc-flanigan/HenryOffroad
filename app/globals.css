@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #070707;
+  color: #f5f5f5;
+}
+
+body {
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #f59e0b;
+  color: #0a0a0a;
+}
+
+.text-display {
+  font-family: var(--font-display), Impact, sans-serif;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold tracking-wide transition-all duration-200;
+}
+
+.btn-primary {
+  @apply btn bg-ember-500 text-ink-950 hover:bg-ember-400 hover:shadow-[0_0_28px_-6px_rgba(245,158,11,0.7)];
+}
+
+.btn-ghost {
+  @apply btn border border-white/15 text-white/90 hover:border-ember-500/60 hover:text-white hover:bg-white/[0.04];
+}
+
+.section {
+  @apply relative py-24 sm:py-28;
+}
+
+.section-eyebrow {
+  @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-ember-500;
+}
+
+.section-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.card {
+  @apply relative overflow-hidden rounded-xl border border-white/10 bg-ink-850/80 p-6 backdrop-blur transition-all duration-300;
+}
+
+.card:hover {
+  @apply border-ember-500/40 shadow-[0_10px_40px_-12px_rgba(245,158,11,0.35)];
+}
+
+.hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(245, 158, 11, 0.5) 30%,
+    rgba(245, 158, 11, 0.5) 70%,
+    transparent 100%
+  );
+}
+
+.scroll-mt-nav {
+  scroll-margin-top: 96px;
+}

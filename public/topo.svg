@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="topo" x="0" y="0" width="600" height="400" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#f59e0b" stroke-width="0.6" opacity="0.45">
+        <path d="M-50 60 C 100 20, 200 120, 350 80 S 600 40, 700 100"/>
+        <path d="M-50 120 C 120 80, 230 200, 380 150 S 620 90, 720 170"/>
+        <path d="M-50 180 C 140 140, 250 260, 410 220 S 640 160, 740 220"/>
+        <path d="M-50 240 C 160 210, 270 320, 430 280 S 650 220, 760 280"/>
+        <path d="M-50 300 C 170 280, 290 380, 450 340 S 660 280, 780 340"/>
+        <path d="M-50 360 C 190 340, 310 440, 470 400 S 680 340, 800 400"/>
+        <circle cx="180" cy="160" r="2.4" fill="#f59e0b" opacity="0.7" stroke="none"/>
+        <circle cx="420" cy="280" r="1.6" fill="#f59e0b" opacity="0.6" stroke="none"/>
+        <circle cx="540" cy="120" r="2" fill="#f59e0b" opacity="0.5" stroke="none"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#topo)"/>
+</svg>
